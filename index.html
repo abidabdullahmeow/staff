@@ -58,7 +58,13 @@
     </main>
 
     <script>
-        const firebaseConfig = { /* PASTE SAME CONFIG */ };
+        const firebaseConfig = {  apiKey: "AIzaSyB-NGIHK_xFoMFhWwREDsEhSB_0UiheFW4",
+            authDomain: "cinnamon-clinic-app.firebaseapp.com",
+            databaseURL: "https://cinnamon-clinic-app-default-rtdb.asia-southeast1.firebasedatabase.app/",
+            projectId: "cinnamon-clinic-app",
+            storageBucket: "cinnamon-clinic-app.firebasestorage.app",
+            messagingSenderId: "935991281187",
+            appId: "1:935991281187:web:03b7e889038c144f455396" };
         firebase.initializeApp(firebaseConfig);
         const auth = firebase.auth();
         const db = firebase.database();
